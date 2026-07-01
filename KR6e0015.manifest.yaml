@@ -1,0 +1,59 @@
+canonical_identifier: bkk:krp/KR6e0015/v1
+canonical_location: https://kanripo.org/bkk/KR6e0015/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大華嚴經略策
+  identifiers:
+    alt_id:
+    - T36n1737
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T36/T36n1737.xml
+    old_id: T36n1737
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0015_000.yaml, hash: 'sha256:2816ca66c43a3b9993d1d28f8ce5cdc54db78c86370012cead233d1e6abe744e'}
+  - {seq: 1, filename: KR6e0015_001.yaml, hash: 'sha256:65c71938dd8bb9c3de9f427fe3bd4538571f99f46df37a0bce212aa4a203206c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0015_000.markers.yaml, hash: 'sha256:185d88492019bb2ac870d72f94e3b9c7d41c90e30e5cdb0d34714714c85e4adb'}
+  - {seq: 1, role: markers, filename: assets/KR6e0015_001.markers.yaml, hash: 'sha256:6995b2e8e33bfb25717affc2feba6baeab615ef2282a63f1974752000c396e86'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0015_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 再刊華嚴略策序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6e0015_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11577
+  label: 大華嚴經略策一卷四十二條
+  type: juan
+  level: 1
+hash: sha256:db85dedcced315fe3c36784dada2e12257acb0fedc808b9ff279539e87783948
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
