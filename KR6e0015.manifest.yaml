@@ -27,11 +27,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6e0015_000.yaml, hash: 'sha256:2816ca66c43a3b9993d1d28f8ce5cdc54db78c86370012cead233d1e6abe744e'}
-  - {seq: 1, filename: KR6e0015_001.yaml, hash: 'sha256:65c71938dd8bb9c3de9f427fe3bd4538571f99f46df37a0bce212aa4a203206c'}
+  - {seq: 0, filename: KR6e0015_000.yaml, hash: 'sha256:f016e752b431ca60b173285103023d872a21a1dd080b6dde1e5b959db37a4c3b'}
+  - {seq: 1, filename: KR6e0015_001.yaml, hash: 'sha256:81dfb670631c7b6e992766afb40a1ae423792e2db62ef425b4d48f27fbef102c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0015_000.markers.yaml, hash: 'sha256:185d88492019bb2ac870d72f94e3b9c7d41c90e30e5cdb0d34714714c85e4adb'}
-  - {seq: 1, role: markers, filename: assets/KR6e0015_001.markers.yaml, hash: 'sha256:6995b2e8e33bfb25717affc2feba6baeab615ef2282a63f1974752000c396e86'}
+  - {seq: 0, role: markers, filename: assets/KR6e0015_000.markers.yaml, hash: 'sha256:7d313292e1c05352a38a9836b6065af15f94f5e4e72a065ee79f3d769a4a415b'}
+  - {seq: 1, role: markers, filename: assets/KR6e0015_001.markers.yaml, hash: 'sha256:3fa1580aac4f6c01bec8225bb3ba9a2c61d79aa5cc972b21eb974f4f72219548'}
 table_of_contents:
 - ref:
     seq: 0
@@ -53,7 +53,4 @@ table_of_contents:
   label: 大華嚴經略策一卷四十二條
   type: juan
   level: 1
-hash: sha256:db85dedcced315fe3c36784dada2e12257acb0fedc808b9ff279539e87783948
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:43dbc16e3332b765ec037dfd2af89bc93d7ca533c6d089bbfbd675c6ad8c30ee
