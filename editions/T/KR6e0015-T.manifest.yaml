@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6e0015_000-T.yaml, hash: 'sha256:f016e752b431ca60b173285103023d872a21a1dd080b6dde1e5b959db37a4c3b'}
+  - {seq: 0, filename: KR6e0015_000-T.yaml, hash: 'sha256:bc06aa539e3601e741703be640bae8446b5680a4a7db91e860b27eb5e2d437b6'}
   - {seq: 1, filename: KR6e0015_001-T.yaml, hash: 'sha256:81dfb670631c7b6e992766afb40a1ae423792e2db62ef425b4d48f27fbef102c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0015_000-T.markers.yaml, hash: 'sha256:eb6fc3a49bb0486072fb33de3174363a7f4fe9f4b63e41dfba7931c4d01c00fd'}
+  - {seq: 0, role: markers, filename: assets/KR6e0015_000-T.markers.yaml, hash: 'sha256:007a6af628060f46f6faf58303baf45034c2ee11a0ac2be0e0c46b1d446a187b'}
   - {seq: 1, role: markers, filename: assets/KR6e0015_001-T.markers.yaml, hash: 'sha256:4d5455b577035808cf746897cdc2ec8870df9ee61a0d6e02ba4fa9eb065ab552'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6e0015_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 再刊華嚴略策序
@@ -45,4 +45,4 @@ table_of_contents:
   label: 大華嚴經略策一卷四十二條
   type: juan
   level: 1
-hash: sha256:f4fdfb64af52277a93806d308d228dfed59614a33d7f1103d19d3488e5d50580
+hash: sha256:61433d9f5fc59785aa08fd2084a3dbb399981903a006de7e07bbb0a7ff48b286
